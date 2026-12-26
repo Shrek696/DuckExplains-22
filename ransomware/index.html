@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<!--
+==============================================================
+   _   _ _____ __  __ _
+  | | | |_   _|  \/  | |
+  | |_| | | | | |\/| | |
+  |  _  | | | | |  | | |___
+  |_| |_| |_| |_|  |_|_____|
+
+  WHAT IS ON THE PAGE: text, buttons and the duck
+==============================================================
+
+  In this file, from top to bottom:
+  1. Page info     the title, and where the look and taps live
+  2. Drawings      the duck and the small pictures
+  3. Home button   back to the start page
+  4. Card 1        The duck cannot open its homework
+  5. Card 2        Ransomware = malware demanding payment
+  6. Card 3        What can be affected?
+  7. Card 4        Why do backups matter?
+  8. Card 5        Does paying guarantee your files return?
+  9. Card 6        Ransomware demands payment after causing harm
+  10. Dots + arrow where you are, and the next card
+
+  Try it: change a question and reload the page.
+==============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="What is ransomware? Tap and swipe to learn.">
+  <meta name="theme-color" content="#000000">
+  <title>What is ransomware?</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<svg class="drawings" width="0" height="0" aria-hidden="true">
+  <defs>
+    <symbol id="duck" viewBox="0 -26 240 236">
+      <path class="duck-body" d="M22 96C22 84 34 82 42 92C58 110 84 112 104 100C88 76 96 30 140 28C184 28 198 68 182 98C210 122 206 174 160 192C104 210 28 188 22 96Z"/>
+      <path d="M24 120C60 176 150 184 198 138C196 164 184 183 160 192C108 210 38 192 24 120Z" fill="#000" opacity=".17"/>
+      <path d="M66 134C84 116 126 116 142 138C130 168 86 172 66 134Z" fill="#000" opacity=".13"/>
+      <path d="M110 58C114 44 126 36 140 36" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+      <path d="M180 72C200 66 220 72 224 82C212 94 192 96 178 92Z" fill="#ff8a1f"/>
+      <path d="M182 84C198 86 212 85 224 82C212 94 192 96 178 92Z" fill="#c95a00"/>
+      <path d="M112 54L196 54L192 74C188 84 172 84 166 70L160 66L154 70C150 88 128 88 124 72L122 62L112 60Z" fill="#0b0d14" stroke="#0b0d14" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M132 76L140 60M174 74L181 60" stroke="#3fd8ff" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+
+    <g id="box-back">
+      <path class="box-inside" d="M72 204H328L360 246H40Z"/>
+      <path class="box-edge" d="M72 204H328L334 212H66Z"/>
+    </g>
+    <g id="box-front">
+      <path class="box-side" d="M40 240H360V366Q360 380 346 380H54Q40 380 40 366Z"/>
+      <path d="M40 336C130 356 270 356 360 336V366Q360 380 346 380H54Q40 380 40 366Z" fill="#000" opacity=".17"/>
+      <path class="box-edge" d="M34 240H366V252H34Z"/>
+      <path d="M130 278L272 272L275 338L133 344Z" fill="#fff"/>
+    </g>
+    <g id="box-lid">
+      <path class="box-edge" d="M72 200H328L372 238H28Z"/>
+      <path class="box-side" d="M28 238H372V268Q372 274 366 274H34Q28 274 28 268Z"/>
+      <path d="M28 262H372V268Q372 274 366 274H34Q28 274 28 268Z" fill="#000" opacity=".17"/>
+      <path d="M176 200H224L230 238V274H170V238Z" fill="#fff" opacity=".55"/>
+    </g>
+    <clipPath id="box-walls"><path d="M-400 -600H800V374H-400Z"/></clipPath>
+    <symbol id="shield" viewBox="0 0 100 100"><path d="M50 4Q68 16 90 17V47Q90 80 50 97Q10 80 10 47V17Q32 16 50 4Z" fill="#42ed9d"/><path d="M50 4Q68 16 90 17V47Q90 80 50 97Z" fill="#000" opacity=".17"/><path d="M20 45V26Q30 25 38 21" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/><path d="M30 50L45 65L71 35" fill="none" stroke="#0b0d14" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="paper" viewBox="0 0 100 100"><path d="M22 4H62L84 26V88Q84 96 76 96H22Q14 96 14 88V12Q14 4 22 4Z" fill="#fff"/><path d="M62 4L84 26H68Q62 26 62 20Z" fill="#b9bcc4"/><path d="M14 84Q49 92 84 84V88Q84 96 76 96H22Q14 96 14 88Z" fill="#000" opacity=".13"/><path d="M26 18H50" fill="none" stroke="#3f8cff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><text x="49" y="54" font-size="21" fill="#24262d" text-anchor="middle" font-family="'Lilita One', Outfit, sans-serif" font-weight="400">2+2=4</text><path d="M26 67H70" fill="none" stroke="#b9bcc4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 78L33 84L44 73" fill="none" stroke="#ff4438" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="lock" viewBox="0 0 100 100"><path d="M29 48V31Q29 9 50 9Q71 9 71 31V48" fill="none" stroke="#b9bcc4" stroke-width="12"/><rect x="14" y="43" width="72" height="53" rx="12" fill="#ffd91a"/><path d="M14 78Q50 90 86 78V84Q86 96 74 96H26Q14 96 14 84Z" fill="#000" opacity=".17"/><path d="M24 62V58Q24 53 29 53H35" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".6"/><circle cx="50" cy="64" r="8" fill="#24262d"/><path d="M50 66V80" stroke="#24262d" stroke-width="7" stroke-linecap="round"/></symbol>
+    <symbol id="check" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#4fdc6b"/><path d="M29 52L44 67L72 35" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="album" viewBox="0 0 100 100"><rect x="10" y="5" width="80" height="90" rx="9" fill="#ff78b7"/><path d="M19 5H25V95H19Q10 95 10 86V14Q10 5 19 5Z" fill="#000" opacity=".17"/><path d="M10 83Q50 91 90 83V86Q90 95 81 95H19Q10 95 10 86Z" fill="#000" opacity=".17"/><rect x="32" y="17" width="50" height="45" rx="4" fill="#fff"/><rect x="36" y="21" width="42" height="33" rx="2" fill="#3f8cff"/><use href="#duck" x="36" y="24" width="28" height="27.5"/><use href="#duck" x="58" y="35" width="18" height="17.7"/><path d="M42 73H72" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="document" viewBox="0 0 100 100"><path d="M22 4H62L84 26V88Q84 96 76 96H22Q14 96 14 88V12Q14 4 22 4Z" fill="#fff"/><path d="M62 4L84 26H68Q62 26 62 20Z" fill="#b9bcc4"/><path d="M14 84Q49 92 84 84V88Q84 96 76 96H22Q14 96 14 88Z" fill="#000" opacity=".13"/><path d="M27 22H50" fill="none" stroke="#3f8cff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 40H71M27 54H71M27 68H58" fill="none" stroke="#b9bcc4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="backup-back" viewBox="0 0 100 100"><path d="M17 38H83L95 54H5Z" fill="#17336b"/></symbol>
+    <symbol id="backup-front" viewBox="0 0 100 100"><path d="M7 54H93V86Q93 95 84 95H16Q7 95 7 86Z" fill="#3f8cff"/><rect x="3" y="50" width="94" height="10" rx="4" fill="#7db4ff"/><path d="M7 84Q50 92 93 84V86Q93 95 84 95H16Q7 95 7 86Z" fill="#000" opacity=".17"/><path d="M40 72A11 11 0 1 0 50 66" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M53 58V74L42 66Z" fill="#fff"/></symbol>
+    <symbol id="drop" viewBox="0 0 100 100"><path d="M50 5Q82 46 82 65A32 32 0 0 1 18 65Q18 46 50 5Z" fill="#3fd8ff"/><path d="M33 66Q34 78 45 82" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/></symbol>
+    <symbol id="shop" viewBox="0 0 100 100"><path d="M10 30H90V88Q90 95 83 95H17Q10 95 10 88Z" fill="#cf8a48"/><path d="M10 84Q50 92 90 84V88Q90 95 83 95H17Q10 95 10 88Z" fill="#000" opacity=".17"/><path d="M10 40H90V52H10Z" fill="#000" opacity=".2"/><rect x="18" y="55" width="36" height="25" rx="3" fill="#3fd8ff"/><path d="M24 70L33 61" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/><path d="M62 60Q62 55 67 55H77Q82 55 82 60V95H62Z" fill="#8f4a1c"/><circle cx="76.5" cy="76" r="2.5" fill="#ffd91a"/><rect x="4" y="8" width="92" height="12" rx="5" fill="#7d8798"/><path d="M4 16H22.4V38A9.2 9.2 0 0 1 4 38Z" fill="var(--accent)"/><path d="M22.4 16H40.8V38A9.2 9.2 0 0 1 22.4 38Z" fill="#fff"/><path d="M40.8 16H59.2V38A9.2 9.2 0 0 1 40.8 38Z" fill="var(--accent)"/><path d="M59.2 16H77.6V38A9.2 9.2 0 0 1 59.2 38Z" fill="#fff"/><path d="M77.6 16H96V38A9.2 9.2 0 0 1 77.6 38Z" fill="var(--accent)"/><path d="M4 34H96V38A9.2 9.2 0 0 1 77.6 38A9.2 9.2 0 0 1 59.2 38A9.2 9.2 0 0 1 40.8 38A9.2 9.2 0 0 1 22.4 38A9.2 9.2 0 0 1 4 38Z" fill="#000" opacity=".13"/></symbol>
+    <symbol id="photo" viewBox="0 0 100 100"><rect x="4" y="12" width="92" height="76" rx="12" fill="#fff"/><rect x="13" y="21" width="74" height="58" rx="5" fill="#3fd8ff"/><path d="M13 66Q50 56 87 66V74Q87 79 82 79H18Q13 79 13 74Z" fill="#3f8cff"/><use href="#duck" x="24" y="20" width="54" height="53.1"/></symbol>
+    <symbol id="note" viewBox="0 0 100 100"><path d="M8 8H92V70L70 92H8Z" fill="#fff"/><path d="M92 70H70V92Z" fill="#b9bcc4"/><path d="M24 34H76M24 52H76M24 70H52" stroke="#b9bcc4" stroke-width="8" stroke-linecap="round"/><circle cx="50" cy="12" r="8" fill="#ff4438"/></symbol>
+    <symbol id="coin" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#e09a00"/><circle cx="50" cy="48" r="43" fill="#ffd91a"/><circle cx="50" cy="48" r="33" fill="none" stroke="#e09a00" stroke-width="4"/><path d="M50 27L56 41L71 42L60 52L64 67L50 59L36 67L40 52L29 42L44 41Z" fill="#e09a00" stroke="#e09a00" stroke-width="4" stroke-linejoin="round"/><path d="M15 40C18 27 26 18 37 14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/></symbol>
+    <symbol id="locked" viewBox="0 0 100 100"><path d="M22 4H62L84 26V88Q84 96 76 96H22Q14 96 14 88V12Q14 4 22 4Z" fill="#bc8cff"/><path d="M62 4L84 26H68Q62 26 62 20Z" fill="#fff" opacity=".6"/><path d="M14 84Q49 92 84 84V88Q84 96 76 96H22Q14 96 14 88Z" fill="#000" opacity=".17"/><path d="M27 20H48" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/><use href="#lock" x="22" y="32" width="54" height="54"/></symbol>
+    <symbol id="demand" viewBox="0 0 100 100"><path d="M8 8H92V74L72 94H8Z" fill="#fff"/><path d="M92 74H72V94Z" fill="#b9bcc4"/><text x="50" y="36" font-size="27" fill="#0b0d14" text-anchor="middle" font-family="'Lilita One', Outfit, sans-serif" font-weight="400">PAY?</text><use href="#coin" x="27" y="42" width="44" height="44"/></symbol>
+  </defs>
+</svg>
+
+<a class="home-button" href="../index.html" aria-label="Start page">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11L12 4L20 11V20H14V14H10V20H4Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg>
+</a>
+
+<main id="feed" tabindex="0" aria-label="Lesson: what is ransomware?">
+
+  <section id="card-1">
+    <h1>The duck cannot open its homework</h1>
+    <button class="scene-button" aria-label="Tap a file">
+      <svg class="scene" viewBox="0 0 400 270" aria-hidden="true">
+      <g class="before"><g class="hopper"><use href="#duck" x="-4" y="116" width="148" height="145.5"/></g></g><g class="after"><g class="hopper"><g class="worried"><use href="#duck" x="-4" y="116" width="148" height="145.5"/><g class="sweat"><use href="#drop" x="40.4" y="130.8" width="17.8" height="17.8"/><use href="#drop" x="28.6" y="153" width="17.8" height="17.8"/><use href="#drop" x="117.4" y="121.9" width="17.8" height="17.8"/></g></g></g></g><use href="#paper" x="128" y="8" width="126" height="126"/><use href="#photo" x="262" y="4" width="134" height="134"/><use href="#note" x="214" y="146" width="116" height="116"/><g class="after"><g class="lock-in" style="--wait:0s"><use href="#lock" x="172" y="66" width="70" height="70"/></g><g class="lock-in" style="--wait:0.2s"><use href="#lock" x="320" y="70" width="70" height="70"/></g><g class="lock-in" style="--wait:0.4s"><use href="#lock" x="258" y="196" width="70" height="70"/></g></g>
+    </svg>
+    </button>
+    <p aria-live="polite">Tap a file</p>
+  </section>
+
+  <section id="card-2">
+    <h2>Ransomware = malware demanding payment</h2>
+    <svg class="scene" viewBox="0 0 400 270" aria-hidden="true">
+      <g class="before"><g class="hopper"><g class="worried"><use href="#duck" x="-4" y="112" width="152" height="149.5"/><g class="sweat"><use href="#drop" x="41.6" y="127.2" width="18.2" height="18.2"/><use href="#drop" x="29.4" y="150" width="18.2" height="18.2"/><use href="#drop" x="120.6" y="118.1" width="18.2" height="18.2"/></g></g></g><use href="#locked" x="134" y="14" width="158" height="158"/><use href="#coin" x="288" y="148" width="104" height="104"/></g><g class="after"><g class="hopper"><g class="worried"><use href="#duck" x="126" y="134" width="134" height="131.8"/><g class="sweat"><use href="#drop" x="166.2" y="147.4" width="16.1" height="16.1"/><use href="#drop" x="155.5" y="167.5" width="16.1" height="16.1"/><use href="#drop" x="235.9" y="139.4" width="16.1" height="16.1"/></g></g></g><g class="pop-in"><use href="#locked" x="20" y="0" width="142" height="142"/></g><g class="pop-in" style="--wait:0.3s"><path d="M176 70H222M206 54L222 70L206 86" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g><g class="pop-in" style="--wait:0.5s"><use href="#demand" x="244" y="2" width="134" height="134"/></g></g>
+    </svg>
+    <button class="action-btn">Explain</button>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-3">
+    <h2>What can be affected?</h2>
+    <div class="things">
+      <button class="thing" data-side="0" aria-pressed="false"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#photo" width="100" height="100"/></svg><b>Pictures</b></button>
+      <button class="thing" data-side="1" aria-pressed="false"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#paper" width="100" height="100"/></svg><b>Documents</b></button>
+      <button class="thing" data-side="2" aria-pressed="false"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#shop" width="100" height="100"/></svg><b>Services</b></button>
+    </div>
+    <svg class="scene" viewBox="0 0 400 270" aria-hidden="true">
+      <g class="idle"><g class="hopper"><use href="#duck" x="100" y="34" width="200" height="196.7"/></g></g>
+      <g class="option still o0"><g class="hopper"><g class="worried"><use href="#duck" x="2" y="92" width="168" height="165.2"/><g class="sweat"><use href="#drop" x="52.4" y="108.8" width="20.2" height="20.2"/><use href="#drop" x="39" y="134" width="20.2" height="20.2"/><use href="#drop" x="139.8" y="98.7" width="20.2" height="20.2"/></g></g></g><use href="#photo" x="178" y="30" width="214" height="214"/><g class="lock-in"><use href="#lock" x="304" y="138" width="96" height="96"/></g></g>
+      <g class="option still o1"><g class="hopper"><g class="worried"><use href="#duck" x="2" y="92" width="168" height="165.2"/><g class="sweat"><use href="#drop" x="52.4" y="108.8" width="20.2" height="20.2"/><use href="#drop" x="39" y="134" width="20.2" height="20.2"/><use href="#drop" x="139.8" y="98.7" width="20.2" height="20.2"/></g></g></g><use href="#paper" x="182" y="26" width="212" height="212"/><g class="lock-in"><use href="#lock" x="300" y="146" width="96" height="96"/></g></g>
+      <g class="option still o2"><g class="hopper"><g class="worried"><use href="#duck" x="2" y="92" width="168" height="165.2"/><g class="sweat"><use href="#drop" x="52.4" y="108.8" width="20.2" height="20.2"/><use href="#drop" x="39" y="134" width="20.2" height="20.2"/><use href="#drop" x="139.8" y="98.7" width="20.2" height="20.2"/></g></g></g><use href="#shop" x="176" y="30" width="220" height="220"/><g class="lock-in"><path d="M252 118L286 96L320 118" fill="none" stroke="#b9bcc4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="230" y="116" width="112" height="42" rx="9" fill="#ff626b" stroke="#fff" stroke-width="5"/><text x="286" y="146" font-size="27" fill="#fff" text-anchor="middle" font-family="'Lilita One', Outfit, sans-serif" font-weight="400">CLOSED</text></g><g class="pop-in" style="--wait:0.35s"><use href="#lock" x="316" y="186" width="74" height="74"/></g></g>
+    </svg>
+    <p aria-live="polite">Tap all three</p>
+  </section>
+
+  <section id="card-4">
+    <h2>Why do backups matter?</h2>
+    <svg class="scene" viewBox="0 0 400 270" aria-hidden="true">
+      <g class="idle"><g class="hopper"><g class="worried"><use href="#duck" x="2" y="92" width="168" height="165.2"/><g class="sweat"><use href="#drop" x="52.4" y="108.8" width="20.2" height="20.2"/><use href="#drop" x="39" y="134" width="20.2" height="20.2"/><use href="#drop" x="139.8" y="98.7" width="20.2" height="20.2"/></g></g></g><g class="pop-in"><use href="#locked" x="184" y="26" width="218" height="218"/></g></g>
+      <g class="option still o0"><g class="hopper"><g class="worried"><use href="#duck" x="2" y="92" width="168" height="165.2"/><g class="sweat"><use href="#drop" x="52.4" y="108.8" width="20.2" height="20.2"/><use href="#drop" x="39" y="134" width="20.2" height="20.2"/><use href="#drop" x="139.8" y="98.7" width="20.2" height="20.2"/></g></g></g><g class="pop-in"><use href="#locked" x="184" y="26" width="218" height="218"/></g></g>
+      <g class="option still o1"><g class="hopper"><use href="#duck" x="-4" y="128" width="138" height="135.7"/></g><use href="#locked" x="116" y="8" width="104" height="104"/><use href="#backup-back" x="206" y="84" width="178" height="178"/><g class="slide-in" style="--from-x:0px;--from-y:110px"><use href="#document" x="240" y="42" width="116" height="116"/></g><use href="#backup-front" x="206" y="84" width="178" height="178"/><g class="pop-in" style="--wait:0.4s"><use href="#shield" x="316" y="174" width="80" height="80"/></g><g class="pop-in" style="--wait:0.65s"><use href="#check" x="338" y="30" width="54" height="54"/></g></g>
+    </svg>
+    <div class="switch">
+      <button data-side="0" aria-pressed="true">Without backup</button>
+      <button data-side="1" aria-pressed="false">With backup</button>
+    </div>
+    <button class="action-btn">Show backup</button>
+    <p aria-live="polite">No separate copy available.</p>
+  </section>
+
+  <section id="card-5" class="box-closed">
+    <h2>Does paying guarantee your files return?</h2>
+    <svg class="scene" viewBox="-80 -40 560 426" aria-hidden="true">
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="box-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <g class="flying-thing"><use href="#locked" x="-30" y="76" width="118" height="118"/></g>
+      <g class="flying-thing"><use href="#album" x="66" y="-36" width="118" height="118"/></g>
+      <g class="flying-thing"><use href="#coin" x="314" y="66" width="118" height="118"/></g>
+      <use href="#box-front"/>
+      <text class="number-word ink" x="203" y="323" font-size="42">?</text>
+      <g class="box-lid"><use href="#box-lid"/></g>
+    </svg>
+    <div class="answers">
+      <button id="wrong-answer" data-feedback="Nope. Payment guarantees nothing.">Yes</button>
+      <button id="right-answer" data-feedback="Right! Recovery is never guaranteed.">No</button>
+    </div>
+    <p id="card-5-text" aria-live="polite"></p>
+  </section>
+
+  <section id="card-6">
+    <svg class="scene" viewBox="0 70 400 316" role="img" aria-label="A happy duck in its box">
+      <circle cx="200" cy="216" r="176"/>
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="happy-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <use href="#box-front"/>
+      <use href="#locked" x="169" y="275" width="64" height="64"/>
+    </svg>
+    <h2>Ransomware demands payment after causing harm</h2>
+    <div class="last-buttons">
+      <a class="big-link" href="../spyware/index.html">Next: What is spyware?</a>
+      <button id="play-again">Play again</button>
+    </div>
+    <small>Only unaffected, usable backups help restore files.</small>
+  </section>
+
+</main>
+
+<div id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<button id="next-button" aria-label="Next">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+</body>
+</html>

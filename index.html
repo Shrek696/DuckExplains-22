@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!--
+==============================================================
+   _   _ _____ __  __ _
+  | | | |_   _|  \/  | |
+  | |_| | | | | |\/| | |
+  |  _  | | | | |  | | |___
+  |_| |_| |_| |_|  |_|_____|
+
+  WHAT IS ON THE PAGE: text, buttons and the duck
+==============================================================
+
+  In this file, from top to bottom:
+  1. Page info     the title, and where the look and taps live
+  2. Drawings      the duck and the small pictures
+  3. Top           the big duck, the title and Start
+  4. Lessons       one card for each lesson
+  5. Other parts   links to the other lessons
+  6. Bottom line   free, no download, no account
+
+  Try it: change "Start" to "Go!" and reload the page.
+==============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="How malware works for people who hate reading. Tap, swipe, done.">
+  <meta name="theme-color" content="#000000">
+  <title>DuckExplains 22: How malware works for TikTok brains</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<svg class="drawings" width="0" height="0" aria-hidden="true">
+  <defs>
+    <symbol id="duck" viewBox="0 -26 240 236">
+      <path class="duck-body" d="M22 96C22 84 34 82 42 92C58 110 84 112 104 100C88 76 96 30 140 28C184 28 198 68 182 98C210 122 206 174 160 192C104 210 28 188 22 96Z"/>
+      <path d="M24 120C60 176 150 184 198 138C196 164 184 183 160 192C108 210 38 192 24 120Z" fill="#000" opacity=".17"/>
+      <path d="M66 134C84 116 126 116 142 138C130 168 86 172 66 134Z" fill="#000" opacity=".13"/>
+      <path d="M110 58C114 44 126 36 140 36" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+      <path d="M180 72C200 66 220 72 224 82C212 94 192 96 178 92Z" fill="#ff8a1f"/>
+      <path d="M182 84C198 86 212 85 224 82C212 94 192 96 178 92Z" fill="#c95a00"/>
+      <path d="M112 54L196 54L192 74C188 84 172 84 166 70L160 66L154 70C150 88 128 88 124 72L122 62L112 60Z" fill="#0b0d14" stroke="#0b0d14" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M132 76L140 60M174 74L181 60" stroke="#3fd8ff" stroke-width="5" stroke-linecap="round"/>
+      <g class="duck-hat">
+        <path d="M112 38L140 -20L170 34C152 26 130 28 112 38Z" fill="#ff3d7f"/>
+        <path d="M124 14L158 12M132 -4L149 -4" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="140" cy="-19" r="8" fill="#fff"/>
+      </g>
+    </symbol>
+    <symbol id="lock" viewBox="0 0 100 100"><path d="M29 48V31Q29 9 50 9Q71 9 71 31V48" fill="none" stroke="#b9bcc4" stroke-width="12"/><rect x="14" y="43" width="72" height="53" rx="12" fill="#ffd91a"/><path d="M14 78Q50 90 86 78V84Q86 96 74 96H26Q14 96 14 84Z" fill="#000" opacity=".17"/><path d="M24 62V58Q24 53 29 53H35" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".6"/><circle cx="50" cy="64" r="8" fill="#24262d"/><path d="M50 66V80" stroke="#24262d" stroke-width="7" stroke-linecap="round"/></symbol>
+    <symbol id="creature" viewBox="0 0 100 100"><path d="M27 32Q12 20 18 5Q32 8 42 22ZM73 32Q88 20 82 5Q68 8 58 22Z" fill="#c93440"/><path d="M33 88V95M67 88V95" fill="none" stroke="#c93440" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 16C78 16 90 36 90 58C90 80 74 92 50 92C26 92 10 80 10 58C10 36 22 16 50 16Z" fill="#ff626b"/><path d="M11 66Q50 86 89 66C86 84 72 92 50 92C28 92 14 84 11 66Z" fill="#000" opacity=".17"/><circle cx="35" cy="48" r="12" fill="#fff"/><circle cx="65" cy="48" r="12" fill="#fff"/><circle cx="38" cy="50" r="5.500" fill="#0b0d14"/><circle cx="62" cy="50" r="5.500" fill="#0b0d14"/><path d="M22 33L42 39M78 33L58 39" fill="none" stroke="#0b0d14" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 67H66Q63 81 50 81Q37 81 34 67Z" fill="#0b0d14"/><path d="M39 67L43.500 74L48 67M52 67L56.500 74L61 67" fill="#fff"/><path d="M19 48Q20 37 26 30" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/></symbol>
+    <symbol id="virus" viewBox="0 0 100 100"><path d="M78 50L91 50M69.8 69.8L79 79M50 78L50 91M30.2 69.8L21 79M22 50L9 50M30.2 30.2L21 21M50 22L50 9M69.8 30.2L79 21" fill="none" stroke="#6fb52a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="92" cy="50" r="6.500" fill="#a8ed54"/><circle cx="79.7" cy="79.7" r="6.500" fill="#a8ed54"/><circle cx="50" cy="92" r="6.500" fill="#a8ed54"/><circle cx="20.3" cy="79.7" r="6.500" fill="#a8ed54"/><circle cx="8" cy="50" r="6.500" fill="#a8ed54"/><circle cx="20.3" cy="20.3" r="6.500" fill="#a8ed54"/><circle cx="50" cy="8" r="6.500" fill="#a8ed54"/><circle cx="79.7" cy="20.3" r="6.500" fill="#a8ed54"/><circle cx="50" cy="50" r="32" fill="#a8ed54"/><path d="M19 57Q50 74 81 57A32 32 0 0 1 19 57Z" fill="#000" opacity=".17"/><circle cx="39" cy="45" r="9" fill="#fff"/><circle cx="61" cy="45" r="9" fill="#fff"/><circle cx="41" cy="46.500" r="4.200" fill="#0b0d14"/><circle cx="59" cy="46.500" r="4.200" fill="#0b0d14"/><path d="M29 34L43 38M71 34L57 38" fill="none" stroke="#0b0d14" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 60H62Q59 71 50 71Q41 71 38 60Z" fill="#0b0d14"/><path d="M43 60L46.500 65.500L50 60" fill="#fff"/></symbol>
+    <symbol id="horse" viewBox="0 0 100 100"><path d="M17 44Q6 48 8 66" fill="none" stroke="#8f4a1c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 48Q16 38 27 38H50L60 13Q63 7 70 9L74 1L79 11L93 24Q97 29 92 33L87 35Q80 34 77 33L73 50V80H61V64H31V80H18Z" fill="#cf8a48"/><path d="M31 57H61V64H31ZM18 70H31V80H18ZM61 70H73V80H61Z" fill="#000" opacity=".17"/><path d="M61 14L51 39" fill="none" stroke="#8f4a1c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="76" cy="20" r="3.500" fill="#0b0d14"/><path d="M66 34L74 37" fill="none" stroke="#ffd91a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 45H42" fill="none" stroke="#eab474" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="8" y="78" width="78" height="8" rx="4" fill="#8f4a1c"/><circle cx="24" cy="89" r="9" fill="#ff9f43"/><circle cx="24" cy="89" r="3" fill="#0b0d14"/><circle cx="68" cy="89" r="9" fill="#ff9f43"/><circle cx="68" cy="89" r="3" fill="#0b0d14"/></symbol>
+    <symbol id="eye" viewBox="0 0 100 100"><path d="M3 50Q50 -2 97 50Q50 102 3 50Z" fill="#4de3ff"/><path d="M3 50Q50 102 97 50Q50 84 3 50Z" fill="#000" opacity=".17"/><path d="M13 50Q50 14 87 50Q50 86 13 50Z" fill="#fff"/><circle cx="50" cy="50" r="18" fill="#3f8cff"/><circle cx="50" cy="50" r="9.500" fill="#0b0d14"/><circle cx="56" cy="44" r="4" fill="#fff"/></symbol>
+    <symbol id="locked" viewBox="0 0 100 100"><path d="M22 4H62L84 26V88Q84 96 76 96H22Q14 96 14 88V12Q14 4 22 4Z" fill="#bc8cff"/><path d="M62 4L84 26H68Q62 26 62 20Z" fill="#fff" opacity=".6"/><path d="M14 84Q49 92 84 84V88Q84 96 76 96H22Q14 96 14 88Z" fill="#000" opacity=".17"/><path d="M27 20H48" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/><use href="#lock" x="22" y="32" width="54" height="54"/></symbol>
+  </defs>
+</svg>
+
+<main>
+
+  <header>
+    <button id="big-duck" aria-label="Tap the duck">
+      <svg viewBox="0 -26 240 236" aria-hidden="true"><use href="#duck" y="-26" width="240" height="236"/></svg>
+    </button>
+    <h1>How malware works for TikTok brains</h1>
+    <a class="start-button" href="malware/index.html">Start</a>
+  </header>
+
+  <nav class="lessons" aria-label="Lessons">
+    <a class="lesson malware-lesson" href="malware/index.html">
+      <svg viewBox="0 0 400 340" aria-hidden="true">
+        <circle cx="255" cy="140" r="150"/><use href="#creature" x="146" y="30" width="218" height="218"/><use href="#duck" x="0" y="150" width="190" height="186.8"/>
+      </svg>
+      <h2>1. What is malware?</h2>
+    </a>
+    <a class="lesson virus-lesson" href="virus/index.html">
+      <svg viewBox="0 0 400 340" aria-hidden="true">
+        <circle cx="255" cy="140" r="150"/><use href="#virus" x="146" y="30" width="218" height="218"/><use href="#duck" x="0" y="150" width="190" height="186.8"/>
+      </svg>
+      <h2>2. What is a virus?</h2>
+    </a>
+    <a class="lesson trojan-lesson" href="trojan/index.html">
+      <svg viewBox="0 0 400 340" aria-hidden="true">
+        <circle cx="255" cy="140" r="150"/><use href="#horse" x="146" y="30" width="218" height="218"/><use href="#duck" x="0" y="150" width="190" height="186.8"/>
+      </svg>
+      <h2>3. What is a Trojan?</h2>
+    </a>
+    <a class="lesson ransomware-lesson" href="ransomware/index.html">
+      <svg viewBox="0 0 400 340" aria-hidden="true">
+        <circle cx="255" cy="140" r="150"/><use href="#locked" x="146" y="30" width="218" height="218"/><use href="#duck" x="0" y="150" width="190" height="186.8"/>
+      </svg>
+      <h2>4. What is ransomware?</h2>
+    </a>
+    <a class="lesson spyware-lesson" href="spyware/index.html">
+      <svg viewBox="0 0 400 340" aria-hidden="true">
+        <circle cx="255" cy="140" r="150"/><use href="#eye" x="146" y="30" width="218" height="218"/><use href="#duck" x="0" y="150" width="190" height="186.8"/>
+      </svg>
+      <h2>5. What is spyware?</h2>
+    </a>
+  </nav>
+
+  <div class="other-parts">
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains/">Part 1</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-2/">Part 2</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-3/">Part 3</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-4/">Part 4</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-5/">Part 5</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-6/">Part 6</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-7/">Part 7</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-8/">Part 8</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-9/">Part 9</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-10/">Part 10</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-11/">Part 11</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-12/">Part 12</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-13/">Part 13</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-14/">Part 14</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-15/">Part 15</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-16/">Part 16</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-17/">Part 17</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-18/">Part 18</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-19/">Part 19</a>
+    <a class="part-button" href="https://shrek696.github.io/DuckExplains-21/">Part 21</a>
+  </div>
+
+  <footer>Free. No download. No account.</footer>
+
+</main>
+
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<!--
+==============================================================
+   _   _ _____ __  __ _
+  | | | |_   _|  \/  | |
+  | |_| | | | | |\/| | |
+  |  _  | | | | |  | | |___
+  |_| |_| |_| |_|  |_|_____|
+
+  WHAT IS ON THE PAGE: text, buttons and the duck
+==============================================================
+
+  In this file, from top to bottom:
+  1. Page info     the title, and where the look and taps live
+  2. Drawings      the duck and the small pictures
+  3. Home button   back to the start page
+  4. Card 1        The duck wants some privacy
+  5. Card 2        Spyware = software that secretly collects information
+  6. Card 3        What information could be affected?
+  7. Card 4        How can the duck protect privacy?
+  8. Card 5        Should every app access everything?
+  9. Card 6        Spyware secretly collects information
+  10. Dots + arrow where you are, and the next card
+
+  Try it: change a question and reload the page.
+==============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="What is spyware? Tap and swipe to learn.">
+  <meta name="theme-color" content="#000000">
+  <title>What is spyware?</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<svg class="drawings" width="0" height="0" aria-hidden="true">
+  <defs>
+    <symbol id="duck" viewBox="0 -26 240 236">
+      <path class="duck-body" d="M22 96C22 84 34 82 42 92C58 110 84 112 104 100C88 76 96 30 140 28C184 28 198 68 182 98C210 122 206 174 160 192C104 210 28 188 22 96Z"/>
+      <path d="M24 120C60 176 150 184 198 138C196 164 184 183 160 192C108 210 38 192 24 120Z" fill="#000" opacity=".17"/>
+      <path d="M66 134C84 116 126 116 142 138C130 168 86 172 66 134Z" fill="#000" opacity=".13"/>
+      <path d="M110 58C114 44 126 36 140 36" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+      <path d="M180 72C200 66 220 72 224 82C212 94 192 96 178 92Z" fill="#ff8a1f"/>
+      <path d="M182 84C198 86 212 85 224 82C212 94 192 96 178 92Z" fill="#c95a00"/>
+      <path d="M112 54L196 54L192 74C188 84 172 84 166 70L160 66L154 70C150 88 128 88 124 72L122 62L112 60Z" fill="#0b0d14" stroke="#0b0d14" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M132 76L140 60M174 74L181 60" stroke="#3fd8ff" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+
+    <g id="box-back">
+      <path class="box-inside" d="M72 204H328L360 246H40Z"/>
+      <path class="box-edge" d="M72 204H328L334 212H66Z"/>
+    </g>
+    <g id="box-front">
+      <path class="box-side" d="M40 240H360V366Q360 380 346 380H54Q40 380 40 366Z"/>
+      <path d="M40 336C130 356 270 356 360 336V366Q360 380 346 380H54Q40 380 40 366Z" fill="#000" opacity=".17"/>
+      <path class="box-edge" d="M34 240H366V252H34Z"/>
+      <path d="M130 278L272 272L275 338L133 344Z" fill="#fff"/>
+    </g>
+    <g id="box-lid">
+      <path class="box-edge" d="M72 200H328L372 238H28Z"/>
+      <path class="box-side" d="M28 238H372V268Q372 274 366 274H34Q28 274 28 268Z"/>
+      <path d="M28 262H372V268Q372 274 366 274H34Q28 274 28 268Z" fill="#000" opacity=".17"/>
+      <path d="M176 200H224L230 238V274H170V238Z" fill="#fff" opacity=".55"/>
+    </g>
+    <clipPath id="box-walls"><path d="M-400 -600H800V374H-400Z"/></clipPath>
+    <symbol id="shield" viewBox="0 0 100 100"><path d="M50 4Q68 16 90 17V47Q90 80 50 97Q10 80 10 47V17Q32 16 50 4Z" fill="#42ed9d"/><path d="M50 4Q68 16 90 17V47Q90 80 50 97Z" fill="#000" opacity=".17"/><path d="M20 45V26Q30 25 38 21" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/><path d="M30 50L45 65L71 35" fill="none" stroke="#0b0d14" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="laptop" viewBox="0 0 100 100"><path d="M22 14H78Q86 14 86 22V72H14V22Q14 14 22 14Z" fill="#fff"/><rect x="20" y="20" width="60" height="46" rx="3" fill="#24262d"/><path d="M2 72H98V76Q98 86 88 86H12Q2 86 2 76Z" fill="#b9bcc4"/><path d="M2 78H98Q97 86 88 86H12Q3 86 2 78Z" fill="#000" opacity=".17"/><path d="M40 72H60V73Q60 77 56 77H44Q40 77 40 73Z" fill="#7d8798"/></symbol>
+    <symbol id="check" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#4fdc6b"/><path d="M29 52L44 67L72 35" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="album" viewBox="0 0 100 100"><rect x="10" y="5" width="80" height="90" rx="9" fill="#ff78b7"/><path d="M19 5H25V95H19Q10 95 10 86V14Q10 5 19 5Z" fill="#000" opacity=".17"/><path d="M10 83Q50 91 90 83V86Q90 95 81 95H19Q10 95 10 86Z" fill="#000" opacity=".17"/><rect x="32" y="17" width="50" height="45" rx="4" fill="#fff"/><rect x="36" y="21" width="42" height="33" rx="2" fill="#3f8cff"/><use href="#duck" x="36" y="24" width="28" height="27.5"/><use href="#duck" x="58" y="35" width="18" height="17.7"/><path d="M42 73H72" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="update" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#3f8cff"/><path d="M6.500 62Q50 78 93.500 62A46 46 0 0 1 6.500 62Z" fill="#000" opacity=".17"/><path d="M26 46A25 25 0 0 1 70 35M74 54A25 25 0 0 1 30 65" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M79 23V46H56ZM21 77V54H44Z" fill="#fff"/></symbol>
+    <symbol id="drop" viewBox="0 0 100 100"><path d="M50 5Q82 46 82 65A32 32 0 0 1 18 65Q18 46 50 5Z" fill="#3fd8ff"/><path d="M33 66Q34 78 45 82" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/></symbol>
+    <symbol id="browser" viewBox="0 0 100 100"><rect x="4" y="8" width="92" height="84" rx="10" fill="#fff"/><path d="M4 28V18Q4 8 14 8H86Q96 8 96 18V28Z" fill="#b9bcc4"/><circle cx="15" cy="18" r="4" fill="#ff4438"/><circle cx="27" cy="18" r="4" fill="#ffd91a"/><circle cx="39" cy="18" r="4" fill="#4fdc6b"/><rect x="49" y="13" width="41" height="10" rx="5" fill="#fff"/></symbol>
+    <symbol id="checklist" viewBox="0 0 100 100"><rect x="12" y="10" width="76" height="86" rx="10" fill="#cf8a48"/><rect x="19" y="18" width="62" height="71" rx="4" fill="#fff"/><rect x="33" y="4" width="34" height="18" rx="6" fill="#7d8798"/><circle cx="50" cy="11" r="3" fill="#fff"/><path d="M27 36L32 41L40 31M27 55L32 60L40 50M27 74L32 79L40 69" fill="none" stroke="#4fdc6b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 37H73M50 56H73M50 75H66" stroke="#b9bcc4" stroke-width="6" stroke-linecap="round"/></symbol>
+    <symbol id="envelope" viewBox="0 0 100 100"><rect x="5" y="18" width="90" height="64" rx="8" fill="#fff"/><path d="M9 76L38 50M91 76L62 50" stroke="#b9bcc4" stroke-width="5" stroke-linecap="round"/><path d="M9 24L50 58L91 24" fill="none" stroke="#b9bcc4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="eye" viewBox="0 0 100 100"><path d="M3 50Q50 -2 97 50Q50 102 3 50Z" fill="#4de3ff"/><path d="M3 50Q50 102 97 50Q50 84 3 50Z" fill="#000" opacity=".17"/><path d="M13 50Q50 14 87 50Q50 86 13 50Z" fill="#fff"/><circle cx="50" cy="50" r="18" fill="#3f8cff"/><circle cx="50" cy="50" r="9.500" fill="#0b0d14"/><circle cx="56" cy="44" r="4" fill="#fff"/></symbol>
+    <symbol id="card" viewBox="0 0 100 100"><rect x="2" y="18" width="96" height="66" rx="10" fill="#fff"/><path d="M2 34V28Q2 18 12 18H88Q98 18 98 28V34Z" fill="#4de3ff"/><path d="M2 76Q50 84 98 76Q97 84 88 84H12Q3 84 2 76Z" fill="#000" opacity=".17"/><rect x="9" y="40" width="36" height="34" rx="6" fill="#24262d"/><use href="#duck" x="12" y="43" width="30" height="29.500"/><path d="M54 46H88M54 57H80M54 68H72" fill="none" stroke="#b9bcc4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="sheer" preserveAspectRatio="none" viewBox="0 0 100 100"><path d="M0 0H100V100Q91 94 83 100Q75 94 67 100Q58 94 50 100Q42 94 33 100Q25 94 17 100Q8 94 0 100Z" fill="#7a5bd0"/><path d="M17 0H33V100Q25 94 17 100ZM50 0H67V100Q58 94 50 100ZM83 0H100V100Q91 94 83 100Z" fill="#000" opacity=".17"/></symbol>
+    <clipPath id="glass"><rect x="296" y="42" width="92" height="116"/></clipPath>
+  </defs>
+</svg>
+
+<a class="home-button" href="../index.html" aria-label="Start page">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11L12 4L20 11V20H14V14H10V20H4Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg>
+</a>
+
+<main id="feed" tabindex="0" aria-label="Lesson: what is spyware?">
+
+  <section id="card-1">
+    <h1>The duck wants some privacy</h1>
+    <button class="scene-button" aria-label="Tap the eye">
+      <svg class="scene" viewBox="0 0 400 270" aria-hidden="true">
+      <g class="before"><g class="hopper"><use href="#duck" x="2" y="100" width="160" height="157.3"/></g></g><g class="after"><g class="hopper"><g class="worried"><use href="#duck" x="2" y="100" width="160" height="157.3"/><g class="sweat"><use href="#drop" x="50" y="116" width="19.2" height="19.2"/><use href="#drop" x="37.2" y="140" width="19.2" height="19.2"/><use href="#drop" x="133.2" y="106.4" width="19.2" height="19.2"/></g></g></g></g><g class="approach" style="--from-x:0px;--from-y:34px"><use href="#eye" x="211" y="-4" width="124" height="124"/></g><use href="#laptop" x="168" y="50" width="210" height="210"/>
+    </svg>
+    </button>
+    <p aria-live="polite">Tap the eye</p>
+  </section>
+
+  <section id="card-2">
+    <h2>Spyware = software that secretly collects information</h2>
+    <svg class="scene" viewBox="0 0 400 270" aria-hidden="true">
+      <g class="hopper"><use href="#duck" x="-6" y="132" width="128" height="125.9"/></g><use href="#eye" x="197" y="-4" width="116" height="116"/><use href="#laptop" x="165" y="54" width="180" height="180"/><g class="after"><circle class="ring" pathLength="1" cx="255" cy="54" r="55" fill="none" stroke="var(--accent)" stroke-width="8"/><g class="pop-in" style="--wait:0.3s"><use href="#browser" x="112" y="176" width="92" height="92"/><use href="#album" x="140" y="211" width="40" height="40"/></g><g class="pop-in" style="--wait:0.5s"><use href="#envelope" x="206" y="176" width="92" height="92"/></g><g class="pop-in" style="--wait:0.7s"><use href="#card" x="300" y="176" width="92" height="92"/></g></g>
+    </svg>
+    <button class="action-btn">Look closer</button>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-3">
+    <h2>What information could be affected?</h2>
+    <div class="things">
+      <button class="thing" data-side="0" aria-pressed="false"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#browser" width="100" height="100"/></svg><b>Activity</b></button>
+      <button class="thing" data-side="1" aria-pressed="false"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#envelope" width="100" height="100"/></svg><b>Messages</b></button>
+      <button class="thing" data-side="2" aria-pressed="false"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#card" width="100" height="100"/></svg><b>Personal data</b></button>
+    </div>
+    <svg class="scene" viewBox="0 0 400 270" aria-hidden="true">
+      <g class="idle"><g class="hopper"><use href="#duck" x="100" y="34" width="200" height="196.7"/></g></g>
+      <g class="option still o0"><g class="hopper"><g class="worried"><use href="#duck" x="2" y="92" width="168" height="165.2"/><g class="sweat"><use href="#drop" x="52.4" y="108.8" width="20.2" height="20.2"/><use href="#drop" x="39" y="134" width="20.2" height="20.2"/><use href="#drop" x="139.8" y="98.7" width="20.2" height="20.2"/></g></g></g><g class="slide-in" style="--from-x:0px;--from-y:90px;--wait:0.3s"><use href="#eye" x="292" y="-2" width="108" height="108"/></g><use href="#browser" x="176" y="58" width="200" height="200"/><use href="#album" x="230" y="134" width="92" height="92"/></g>
+      <g class="option still o1"><g class="hopper"><g class="worried"><use href="#duck" x="2" y="92" width="168" height="165.2"/><g class="sweat"><use href="#drop" x="52.4" y="108.8" width="20.2" height="20.2"/><use href="#drop" x="39" y="134" width="20.2" height="20.2"/><use href="#drop" x="139.8" y="98.7" width="20.2" height="20.2"/></g></g></g><g class="slide-in" style="--from-x:0px;--from-y:90px;--wait:0.3s"><use href="#eye" x="292" y="-2" width="108" height="108"/></g><use href="#envelope" x="176" y="58" width="206" height="206"/></g>
+      <g class="option still o2"><g class="hopper"><g class="worried"><use href="#duck" x="2" y="92" width="168" height="165.2"/><g class="sweat"><use href="#drop" x="52.4" y="108.8" width="20.2" height="20.2"/><use href="#drop" x="39" y="134" width="20.2" height="20.2"/><use href="#drop" x="139.8" y="98.7" width="20.2" height="20.2"/></g></g></g><g class="slide-in" style="--from-x:0px;--from-y:90px;--wait:0.3s"><use href="#eye" x="292" y="-2" width="108" height="108"/></g><use href="#card" x="176" y="58" width="206" height="206"/></g>
+    </svg>
+    <p aria-live="polite">Tap all three</p>
+  </section>
+
+  <section id="card-4">
+    <h2>How can the duck protect privacy?</h2>
+    <svg class="scene" viewBox="0 0 400 270" aria-hidden="true">
+      <g class="idle"><g class="hopper"><use href="#duck" x="100" y="34" width="200" height="196.7"/></g></g>
+      <g class="option still o0"><g class="hopper"><use href="#duck" x="-6" y="128" width="132" height="129.8"/></g><g class="pop-in"><use href="#checklist" x="116" y="24" width="166" height="166"/></g><g class="privacy"><rect x="290" y="36" width="104" height="128" rx="8" fill="#fff"/><rect x="296" y="42" width="92" height="116" fill="#17336b"/><use href="#eye" x="304" y="62" width="76" height="76"/><g clip-path="url(#glass)"><g class="draw-left"><use href="#sheer" x="296" y="40" width="47" height="122"/></g><g class="draw-right"><use href="#sheer" x="341" y="40" width="47" height="122"/></g></g><path d="M289 37H395" fill="none" stroke="#cf8a48" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><g class="pop-in" style="--wait:0.95s"><path d="M322 98Q342 114 362 98M328 106L322 115M342 110V120M356 106L362 115" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></g></g>
+      <g class="option still o1"><g class="hopper"><use href="#duck" x="-6" y="128" width="132" height="129.8"/></g><g class="pop-in"><use href="#update" x="128" y="36" width="142" height="142"/></g><g class="pop-in" style="--wait:0.4s"><use href="#check" x="224" y="132" width="58" height="58"/></g><g class="privacy"><rect x="290" y="36" width="104" height="128" rx="8" fill="#fff"/><rect x="296" y="42" width="92" height="116" fill="#17336b"/><use href="#eye" x="304" y="62" width="76" height="76"/><g clip-path="url(#glass)"><g class="draw-left"><use href="#sheer" x="296" y="40" width="47" height="122"/></g><g class="draw-right"><use href="#sheer" x="341" y="40" width="47" height="122"/></g></g><path d="M289 37H395" fill="none" stroke="#cf8a48" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><g class="pop-in" style="--wait:0.95s"><path d="M322 98Q342 114 362 98M328 106L322 115M342 110V120M356 106L362 115" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></g></g>
+      <g class="option still o2"><g class="hopper"><use href="#duck" x="-6" y="128" width="132" height="129.8"/></g><use href="#browser" x="116" y="24" width="162" height="162"/><g class="pop-in" style="--wait:0.1s"><use href="#shield" x="157" y="76" width="80" height="80"/></g><g class="pop-in" style="--wait:0.4s"><use href="#check" x="224" y="132" width="58" height="58"/></g><g class="privacy"><rect x="290" y="36" width="104" height="128" rx="8" fill="#fff"/><rect x="296" y="42" width="92" height="116" fill="#17336b"/><use href="#eye" x="304" y="62" width="76" height="76"/><g clip-path="url(#glass)"><g class="draw-left"><use href="#sheer" x="296" y="40" width="47" height="122"/></g><g class="draw-right"><use href="#sheer" x="341" y="40" width="47" height="122"/></g></g><path d="M289 37H395" fill="none" stroke="#cf8a48" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><g class="pop-in" style="--wait:0.95s"><path d="M322 98Q342 114 362 98M328 106L322 115M342 110V120M356 106L362 115" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></g></g>
+    </svg>
+    <div class="switch">
+      <button data-side="0" aria-pressed="false">Permissions</button>
+      <button data-side="1" aria-pressed="false">Updates</button>
+      <button data-side="2" aria-pressed="false">Trusted apps</button>
+    </div>
+    <p aria-live="polite">Tap all three</p>
+  </section>
+
+  <section id="card-5" class="box-closed">
+    <h2>Should every app access everything?</h2>
+    <svg class="scene" viewBox="-80 -40 560 426" aria-hidden="true">
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="box-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <g class="flying-thing"><use href="#eye" x="-30" y="76" width="118" height="118"/></g>
+      <g class="flying-thing"><use href="#envelope" x="66" y="-36" width="118" height="118"/></g>
+      <g class="flying-thing"><use href="#shield" x="314" y="66" width="118" height="118"/></g>
+      <use href="#box-front"/>
+      <text class="number-word ink" x="203" y="323" font-size="42">?</text>
+      <g class="box-lid"><use href="#box-lid"/></g>
+    </svg>
+    <div class="answers side-by-side">
+      <button id="wrong-answer" data-feedback="Nope. Review permissions carefully.">Yes</button>
+      <button id="right-answer" data-feedback="Right! Only allow necessary access.">No</button>
+    </div>
+    <p id="card-5-text" aria-live="polite"></p>
+  </section>
+
+  <section id="card-6">
+    <svg class="scene" viewBox="0 70 400 316" role="img" aria-label="A happy duck in its box">
+      <circle cx="200" cy="216" r="176"/>
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="happy-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <use href="#box-front"/>
+      <use href="#eye" x="169" y="275" width="64" height="64"/>
+    </svg>
+    <h2>Spyware secretly collects information</h2>
+    <div class="last-buttons">
+      <a class="big-link" href="../index.html">All lessons</a>
+      <button id="play-again">Play again</button>
+    </div>
+    <small>Five malware concepts learned!</small>
+  </section>
+
+</main>
+
+<div id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<button id="next-button" aria-label="Next">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+</body>
+</html>
