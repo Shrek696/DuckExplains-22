@@ -126,6 +126,7 @@ Nothing is downloaded or installed by the demonstrations.
   IP addresses, DNS, routers and data packets
 - [Part 21](https://shrek696.github.io/DuckExplains-21/): cybersecurity,
   assets, threats, vulnerabilities and risk
+- [Part 23](https://shrek696.github.io/DuckExplains-23/): password security
 
 ---
 
